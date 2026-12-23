@@ -5,29 +5,18 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Tansu</title>
         <sparkle:bundleIdentifier>jp.rainbowdevil.tansu</sparkle:bundleIdentifier>
         <item>
-            <title>0.4.0</title>
-            <pubDate>Wed, 23 Dec 2026 19:38:14 +0900</pubDate>
-            <sparkle:version>226</sparkle:version>
-            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <title>0.4.1</title>
+            <pubDate>Wed, 23 Dec 2026 20:07:49 +0900</pubDate>
+            <sparkle:version>227</sparkle:version>
+            <sparkle:shortVersionString>0.4.1</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[## 新しい機能
-- **自動アップデート**：新しい版が出ると知らせ、ダウンロードして入れ替えられます（設定「一般 › アップデート」）
-- **zip・rar を開くと、同じフォルダに展開します**。前の動きに戻すには、設定「ファイル一覧 › 開き方」で選べます
-- Android のアプリ（APK）とログのプレビュー
-- HTML のプレビューで、ページとしての表示とソースを切り替え
-- つないだ Android 端末の中のファイルを、サイドバーから操作
-- コピー・移動中の速さのグラフ
-
-## 直したこと
-- 隠したフォルダツリーが、起動し直した後や新しいウインドウで出てくる
-- 確認の画面を出している間、フォルダの読み込みやプレビューが止まる
-- クラウドのフォルダで操作を断られたときに、理由と次にすることを知らせる
-- そのほか、プレビューと安定性の改善
+            <description sparkle:format="markdown"><![CDATA[## 直したこと
+- zip や rar を展開すると、実行権限とシンボリックリンクが失われ、中のアプリが起動できなくなる
 ]]></description>
-            <enclosure url="https://github.com/kenjikitamura/tansu-updates/releases/download/v0.4.0/Tansu-0.4.0.zip" length="18355169" type="application/octet-stream" sparkle:edSignature="HDU258/anYPxdKy/SMeI4SIlH8tQ/PRLbPnIhuEChPqkI5/HmTSkXFmrETAOWSlJgbUzVTyYEQE8lCWhVK0ODA=="></enclosure>
+            <enclosure url="https://github.com/kenjikitamura/tansu-updates/releases/download/v0.4.1/Tansu-0.4.1.zip" length="18362573" type="application/octet-stream" sparkle:edSignature="6QLanQlgUadSvC8qcZnNUmwscrxFvrAwBdtGQhr5gj+rJS7jJPXzsJGKoIvJ1SMFr2Fk4HnE4g/TIxEv89VZAg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 6trEBzbwTDgU6W3JKeF9ByIwCc1wutm5GyrdecJQDKM+zZJzMkDRMIK1+M46RPX13jWgLUgPXvySuqracoP9Bw==
-length: 2210
+edSignature: P9h7jJWgWcAFH5fMF0Q2GeWOGhPyH4ygEvLon9NowOFUWtXXUT27PQU+4oNdcMO1irOfWz4PmdYBS8LFPpsfCQ==
+length: 1363
 -->
